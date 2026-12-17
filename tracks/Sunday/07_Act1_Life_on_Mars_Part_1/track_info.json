@@ -1,0 +1,81 @@
+{
+  "track_id": "sun_T07",
+  "night": "sunday",
+  "act": 1,
+  "song_title": "Life on Mars (Part 1)",
+  "performers": "",
+  "duration_sec": 102.0,
+  "tempo_bpm": 129.2,
+  "matched_other_night_id": null,
+  "video_file": "sun_T07_Life_on_Mars_Part_1.mp4",
+  "master_wav": "sun_T07_Life_on_Mars_Part_1_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 4895765,
+  "camera_clock_ratio_a": 1.0000479141819938,
+  "nudge_samples_vs_master": 0,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch3_Lead_Vocal_Raw.wav",
+    "03_Ableton_Ch4_Sec_Vocal_Inst.wav",
+    "04_Ableton_Ch5_Keys_Tonal_L.wav",
+    "05_Ableton_Ch6_Keys_Tonal_R.wav",
+    "06_Ableton_Ch7_Band_R.wav",
+    "02b_Ableton_Ch3_Lead_Vocal_Declipped.wav",
+    "07_WirelessPro_TX1_Raw.wav",
+    "08_WirelessPro_TX2_Raw.wav",
+    "09_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -38.9,
+      "peak_db": -10.9,
+      "clipped_samples": 0
+    },
+    "ableton_ch3": {
+      "rms_db": -12.8,
+      "peak_db": 0.0,
+      "clipped_samples": 18786
+    },
+    "ableton_ch4": {
+      "rms_db": -29.9,
+      "peak_db": -7.0,
+      "clipped_samples": 0
+    },
+    "ableton_ch5": {
+      "rms_db": -44.3,
+      "peak_db": -18.4,
+      "clipped_samples": 0
+    },
+    "ableton_ch6": {
+      "rms_db": -44.4,
+      "peak_db": -18.4,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -34.8,
+      "peak_db": -6.6,
+      "clipped_samples": 0
+    },
+    "wireless_tx1": {
+      "rms_db": -28.6,
+      "shift_ms": 0.06,
+      "pol": 1
+    },
+    "wireless_tx2": {
+      "rms_db": -22.5,
+      "shift_ms": 2.25,
+      "pol": 1
+    },
+    "xh2_room": {
+      "rms_db": -21.5,
+      "shift_ms": 0.0,
+      "pol": -1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 18786,
+    "vocal_share": 0.944,
+    "mean_rms_db": -29.1
+  },
+  "whisper_cue": "affair to the girl with the mousey head but her mommy is yelling no and her daddy has told her to go but her friend is nowhere to be seen though she walks through her sunken dream to the seat with the clearest view and she's hooked to the silver screen but the // Are you receiving this transmission from David Bowie from the Philanthrope? Yes, we are receiving it. It's time, it's time to whip them a racket out and clock them on the table. Trailers fighting in the dance hall. Oh man, look at those cavemen go. It's a frea"
+}

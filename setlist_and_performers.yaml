@@ -1,0 +1,791 @@
+show_eyebrow: Cabaret '25
+show_title: A DANGAR SPACE ODDYSSEY
+cast_group: Dangar Astronautical Cabaret Players
+cast_members:
+- Abby
+- Aileen
+- Alana
+- Alex
+- Ang
+- Anna
+- Billie
+- Brae
+- Bruce
+- Charlotte
+- Coco
+- Dale
+- Ez
+- Gil
+- Graham
+- Gwen
+- Irene
+- Jack
+- James
+- Jeremy
+- Jo C
+- Jo D
+- Jona
+- Judy
+- Judith
+- Juno
+- Karen
+- Kim
+- Lex
+- Lila
+- Lou
+- Marina
+- Nina
+- Penny
+- Pete G
+- Pete H
+- Pippa
+- Robin
+- Roland
+- Sadie
+- Seamus
+- Skye
+- Steve
+- Stu
+- Tom
+- Wally
+instructions: 'Official song_title & act populated from programme. Optionally fill in per-song `performers`
+  names (e.g. from the 46 cast members above) after listening to deliverables/audio_masters/, then run:
+  /Users/peter/silenus/autoTube/.venv/bin/python -m engine.cabaret_patch --apply-titles'
+tracks:
+- track_id: sat_T01
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 01
+  song_title: Welcome, and Star Trek intro
+  performers: ''
+  duration_sec: 95.0
+  ableton_span: 542.7s - 637.7s
+  matched_other_night_id: sun_T01
+  whisper_cue: Yeah. Yeah. Yeah. After numerous exhausting battles, the Klingon Council, over the parking
+    space, tried to // A fragile piece has now been achieved. The weary crew of Starship Ulysses, under
+    the wise leadership of Admiral Wally Boyle. And a master part on the journey home to our beloved planet
+    Dacus
+- track_id: sat_T02
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 02
+  song_title: Down by The Riverside
+  performers: ''
+  duration_sec: 236.0
+  ableton_span: 641.7s - 877.7s
+  matched_other_night_id: ''
+  whisper_cue: We are still on our way home, and we hear your voice. I'm gonna lay down my sword and shield.
+    // Yeah. Down by the riverside. Gonna lay down my sword and shield. Down by the riverside. Down by
+    that riverside. I ain't gonna study war no more. Ain't gonna study war no more. Ain't gonna study
+    war no mo
+- track_id: sat_T03
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 03
+  song_title: Why does the sun shine?
+  performers: ''
+  duration_sec: 192.0
+  ableton_span: 927.7s - 1119.7s
+  matched_other_night_id: ''
+  whisper_cue: just that one there, that big one right there with Chief Mechanic Dub Sulphate to run us
+    through an important safety briefing. That's Dab Sulphate I'll have you know. I'm sorry you all look
+    the same to me. Thank you very much I'm Dab Sulphate I'm your Chief Me // A mass of incandescent gas
+    A giganti
+- track_id: sat_T04
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 04
+  song_title: Three Goddesses
+  performers: ''
+  duration_sec: 106.5
+  ableton_span: 1196.7s - 1303.2s
+  matched_other_night_id: ''
+  whisper_cue: and add on another five years, a breakdown on the freeway, and a ferry fare increase. Oh
+    yes, it'll be years and years and years from now. Cool, very cool. We have them wrapped around our
+    fingers.
+- track_id: sat_T05
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 05
+  song_title: Wrapped around your finger
+  performers: ''
+  duration_sec: 274.0
+  ableton_span: 1303.2s - 1577.2s
+  matched_other_night_id: ''
+  whisper_cue: Staring at the ring around your finger I have only come here seeking knowledge Things they
+    would not teach me up in college I can see the destiny you sold Turn into a shining band of gold And
+    I'll be wrapped around your finger // Oh
+- track_id: sat_T06
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 06
+  song_title: Space Oddity
+  performers: ''
+  duration_sec: 237.5
+  ableton_span: 1577.2s - 1814.7s
+  matched_other_night_id: ''
+  whisper_cue: today. But morale is low. Not even your delightful headpiece, crafted by first mate Lisa
+    Hayes, can lift our spirits. We seek assistance. Are you out there, Bowie? Is that your lightning
+    bolt we can see, Bowie? Can you guide us? Can we get Ziggy with your star // God's love be with you
+    This is groun
+- track_id: sat_T07
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 07
+  song_title: Bowie's in Space
+  performers: ''
+  duration_sec: 219.0
+  ableton_span: 1823.7s - 2042.7s
+  matched_other_night_id: sun_T06
+  whisper_cue: Bowie's in space Bowie's in space Watch doing our fair man That was pretty freaky Bowie
+    Oh Bowie Is it cold out in space Bowie? You can borrow my jumper if you'd like to Bowie Does the cold
+    of deep space make your nipples get pointy Bowie? Does a little bit Ju // Oh, yeah, man, this is Bowie
+    back to
+- track_id: sat_T08
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 08
+  song_title: Life on Mars (A Day in the Dangar Life)
+  performers: ''
+  duration_sec: 120.0
+  ableton_span: 2224.7s - 2344.7s
+  matched_other_night_id: sun_T08
+  whisper_cue: 'It''s a day in the Dengar life, Shaz bought us throne and knife, the bolo is closed today,
+    cause lians on strike again, see their mice and their million hearts, from my people to the Norfolk
+    brawls, well Britannia is out of bounds, tell my mother my darkened cl // Can you hear me, Maraca
+    Man? We can '
+- track_id: sat_T09
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 09
+  song_title: Money
+  performers: ''
+  duration_sec: 299.0
+  ableton_span: 2426.7s - 2725.7s
+  matched_other_night_id: ''
+  whisper_cue: 'It''s very simple, you go to the big beautiful address that I give you, you give the large
+    briefcase to the funny orange man with the red rug on his head and then I pay you a pittance. An illegal
+    alien has no rights. If you refuse, you''ll be deported to space,  // You can take it on the chin,
+    call a '
+- track_id: sat_T10
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 10
+  song_title: Science Fiction
+  performers: ''
+  duration_sec: 208.0
+  ableton_span: 2734.7s - 2942.7s
+  matched_other_night_id: ''
+  whisper_cue: 'I thought that love was science fiction until I saw you today. Now that love is my addiction,
+    I''ve thrown all my books away. I thought that love was science fiction until I saw you today. Now
+    that love is my addiction, I''ve thrown all my books away. // Oh, oh, oh, oh, oh. Oh, oh, oh, oh.
+    When I was '
+- track_id: sat_T11
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 11
+  song_title: Mac the Knife
+  performers: ''
+  duration_sec: 240.0
+  ableton_span: 2989.7s - 3229.7s
+  matched_other_night_id: ''
+  whisper_cue: And you're very, very sharp. Oh, the shark has pearly teeth, dear, and he shows them pearly
+    whites, just a jackknife. // Could it be, could it be, Angeline Knife? Oh, on a tugboat, down by the
+    river, don't you know? There's a seaman back, but there's men's bags just by the way, dear. Now that
+    cat ca
+- track_id: sat_T12
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 12
+  song_title: Fire
+  performers: ''
+  duration_sec: 219.0
+  ableton_span: 3230.7s - 3449.7s
+  matched_other_night_id: ''
+  whisper_cue: a complete reboot, which we all know can only result in... Red alert, red alert, man your
+    body stations. Red alert, red alert, man your body stations. One, two, three. ["Dance of the Sugar
+    Plum Fairy"] ["Dance of the Sugar Plum Fairy"] // Let me stand next to your fire. Come on, let me
+    stand. Let me
+- track_id: sat_T13
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 13
+  song_title: Where Pathways Meet
+  performers: ''
+  duration_sec: 191.0
+  ableton_span: 3500.7s - 3691.7s
+  matched_other_night_id: ''
+  whisper_cue: with alien air blows through. . . .
+- track_id: sat_T14
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 14
+  song_title: Sleeping sun
+  performers: ''
+  duration_sec: 340.5
+  ableton_span: 3704.7s - 4045.2s
+  matched_other_night_id: sun_T15
+  whisper_cue: 'This is the first mate taking over the captain''s log, Stardate, OMG, I have no idea.
+    We''re now in the mysterious, unplumbed, and dangerously beguiling depths of the siren solar system.
+    Half the crew are bewitched, including the captain and our chief steward, L // Of a soulless sea Oh,
+    how a wish To '
+- track_id: sat_T15
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 15
+  song_title: Song to the Siren intro
+  performers: ''
+  duration_sec: 88.5
+  ableton_span: 4045.2s - 4133.7s
+  matched_other_night_id: ''
+  whisper_cue: Oh, the siren call is getting stronger. All that our bewitched crew can speak of are serendipity
+    chop tops and the terrible bliss that awaits them out there.
+- track_id: sat_T16
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 16
+  song_title: Moonglow
+  performers: ''
+  duration_sec: 65.0
+  ableton_span: 4138.7s - 4203.7s
+  matched_other_night_id: ''
+  whisper_cue: Like someone who hasn't any country, like a stranger visiting from Mars, I went around
+    alone, just like a rolling stone, until I saw a message in the stars. It must have been moon low.
+- track_id: sat_T17
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 17
+  song_title: I Wanna Be Loved by You
+  performers: ''
+  duration_sec: 63.0
+  ableton_span: 4210.7s - 4273.7s
+  matched_other_night_id: ''
+  whisper_cue: I wanna be loved by you, just you, ain't nobody else but you. I wanna be loved by you,
+    hello. Ooh, ooh, ooh, ooh. I wanna be kissed by you, just you, ain't nobody else but you. I wanna
+    be kissed by you, hello. I could not aspire to anything higher than to fill
+- track_id: sat_T18
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 18
+  song_title: Sentimental Journey
+  performers: ''
+  duration_sec: 198.0
+  ableton_span: 4300.7s - 4498.7s
+  matched_other_night_id: ''
+  whisper_cue: Sentimental journey, gonna set my heart at ease. Gonna make a sentimental journey to renew
+    old memories. Got my bag, I've got my reservation. Spent each time I could afford. Like a child in
+    wild anticipation. Long to hear that all aboard. Seven.
+- track_id: sat_T19
+  night: saturday
+  act: 1
+  working_label: Saturday · Act 1 · Tune 19
+  song_title: Song to the Siren
+  performers: ''
+  duration_sec: 184.0
+  ableton_span: 4548.7s - 4732.7s
+  matched_other_night_id: sun_T17
+  whisper_cue: 'Long afloat on shipless ocean, I did all my best to smile. Till your singing eyes and
+    fingers drew me loving to your aisle. And you said sail to me, sail to me, let me enfold you. Here
+    I am. // Did I dream you, dreamed about me, were you hell when I was fought? Now my broken boat is
+    leaning, broken '
+- track_id: sat_T20
+  night: saturday
+  act: 2
+  working_label: Saturday · Act 2 · Tune 20
+  song_title: Strauss, Richard and Johann together again
+  performers: ''
+  duration_sec: 124.0
+  ableton_span: 7807.28s - 7931.28s
+  matched_other_night_id: sun_T18
+  whisper_cue: As we complete our voyage back to planet Dango, if you're tempted to throw any monkey bones
+    on the stage during this number, please don't. Keep them to yourself.
+- track_id: sat_T21
+  night: saturday
+  act: 2
+  working_label: Saturday · Act 2 · Tune 21
+  song_title: Poem & Mr Spaceman
+  performers: ''
+  duration_sec: 170.0
+  ableton_span: 7936.28s - 8106.28s
+  matched_other_night_id: ''
+  whisper_cue: I'm sorry, Captain, I'm afraid I can't do that. I think you know what the problem is, just
+    as well as I do. I know you were planning to block me from stealing the show. // to run about consultancy's
+    floor.
+- track_id: sat_T22
+  night: saturday
+  act: 2
+  working_label: Saturday · Act 2 · Tune 22
+  song_title: Across the Universe
+  performers: ''
+  duration_sec: 299.5
+  ableton_span: 8558.28s - 8857.78s
+  matched_other_night_id: ''
+  whisper_cue: One, two, three, four. One, two, three, four. Words are flowing out like endless rain into
+    a paper cup. They slither while they pass. They slip away across the universe. Tiles of sorrow, waves
+    of joy are drifting through my open mind, possessing and caressing  // Nothing's gonna change my world,
+    not
+- track_id: sat_T23
+  night: saturday
+  act: 2
+  working_label: Saturday · Act 2 · Tune 23
+  song_title: Anyone who Knows what Love is
+  performers: ''
+  duration_sec: 188.5
+  ableton_span: 8857.78s - 9046.28s
+  matched_other_night_id: ''
+  whisper_cue: Yeah! Anyone? Anyone? Anyone? Anyone? // All this, we'll understand I just feel so sorry
+    For the ones who pretty me
+- track_id: sat_T24
+  night: saturday
+  act: 2
+  working_label: Saturday · Act 2 · Tune 24
+  song_title: Sledgehammer
+  performers: ''
+  duration_sec: 298.0
+  ableton_span: 9062.28s - 9360.28s
+  matched_other_night_id: ''
+  whisper_cue: luring the Ulysses into an endless bacchanalian orgy, resulting in a hangover of herculean
+    proportions and catastrophic memory loss for which we are all grateful. // You could have a bumper
+    car bumping The amusement never ends I wanna be your sledgehammer Once you call my name I wanna be
+    your sledge
+- track_id: sat_T25
+  night: saturday
+  act: 2
+  working_label: Saturday · Act 2 · Tune 25
+  song_title: Body was Made
+  performers: ''
+  duration_sec: 181.0
+  ableton_span: 9410.28s - 9591.28s
+  matched_other_night_id: sun_T23
+  whisper_cue: Let's hear it for the first time. Let's hear it for the first time. Let's hear it for the
+    first time. Let's hear it for the first time. My body was made in this particular way. There's nothing
+    any old patrician wanna say. Your social police, hey, get out of my // Hey, my body's made, so just
+    fucking
+- track_id: sat_T26
+  night: saturday
+  act: 2
+  working_label: Saturday · Act 2 · Tune 26
+  song_title: Whole of the Moon
+  performers: ''
+  duration_sec: 246.0
+  ableton_span: 9592.28s - 9838.28s
+  matched_other_night_id: sun_T24
+  whisper_cue: Captain's log, star date, land ho, we can see the moon, the moon, the moon above our island
+    home, we're getting close. // Stretched out your heels, you stretched for the sky And you know how
+    it feels to reach too high Too far, too soon You saw the whole of the moon And I was grounded While
+    you fille
+- track_id: sat_T27
+  night: saturday
+  act: 2
+  working_label: Saturday · Act 2 · Tune 27
+  song_title: Fly Me To The Moon
+  performers: ''
+  duration_sec: 194.5
+  ableton_span: 9867.28s - 10061.78s
+  matched_other_night_id: ''
+  whisper_cue: One, two, three. ["Astronaut Jack"] Round of applause for Astronaut Jack. ["Astronaut Jack"]
+    // Oh
+- track_id: sat_T28
+  night: saturday
+  act: 2
+  working_label: Saturday · Act 2 · Tune 28
+  song_title: La Isla Bonita
+  performers: ''
+  duration_sec: 218.5
+  ableton_span: 10061.78s - 10280.28s
+  matched_other_night_id: ''
+  whisper_cue: Señorita Shepard, que bonita! Hola, señoritas! Quiero estar en la isla! Last night I dreamt
+    of the river Just like I'd never gone I knew the song a young girl with eyes like the desert It all
+    seemed like yesterday, not yesterday // I long to be La Isla Bonita And when the samba play The sun
+    would se
+- track_id: sat_T29
+  night: saturday
+  act: 2
+  working_label: Saturday · Act 2 · Tune 29
+  song_title: Crazy in Love
+  performers: ''
+  duration_sec: 112.5
+  ableton_span: 10407.02s - 10519.52s
+  matched_other_night_id: ''
+  whisper_cue: O-oh, oh-oh, oh-oh, no, no, no. O-oh, oh-oh, oh-oh, no, no, no. O-oh, oh-oh, oh-oh, no,
+    no, no. O-oh, oh-oh, oh-oh, no. I look and stare so deep in your eyes, I'm touching you more and more,
+    any time. And you know I don't understand just how you're looking to  // Got me looking, got me looking
+    so cr
+- track_id: sat_T30
+  night: saturday
+  act: 2
+  working_label: Saturday · Act 2 · Tune 30
+  song_title: Starman
+  performers: ''
+  duration_sec: 326.0
+  ableton_span: 10545.52s - 10871.52s
+  matched_other_night_id: sun_T28
+  whisper_cue: I didn't know what time it was, the lights were low. I leaned back on my radio. And Cap
+    was laying down some rock and roll that I solely said. Then the last song, it seemed to fade, came
+    back like its whole voice on a wave of phase. That was no DJ, that was Ha // Let the children use
+    it, let the chi
+- track_id: sun_T01
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 01
+  song_title: Welcome, and Star Trek intro
+  performers: ''
+  duration_sec: 88.0
+  ableton_span: 402.5s - 490.5s
+  matched_other_night_id: sat_T01
+  whisper_cue: Captain's log, Stardate 2625. After numerous exhausting battles with the Klingon Council
+    over the parking space-time continuum, a fragile piece has now been achieved. The weary crew of the
+    Starship Ulysses under the wise leadership of Admiral Wally Bauer can a // can at last embark on the
+    journey ho
+- track_id: sun_T02
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 02
+  song_title: Down by The Riverside
+  performers: ''
+  duration_sec: 318.0
+  ableton_span: 491.5s - 809.5s
+  matched_other_night_id: ''
+  whisper_cue: I'm gonna lay down my soul to you, I'm gonna lay down my soul to you, I'm gonna lay down
+    my soul to you, I'm gonna lay down my soul to you, Down by the riverside, Down by the riverside, Down
+    by the riverside, I'm gonna lay down my soul to you.
+- track_id: sun_T03
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 03
+  song_title: Why does the sun shine?
+  performers: ''
+  duration_sec: 192.0
+  ableton_span: 810.5s - 1002.5s
+  matched_other_night_id: ''
+  whisper_cue: the flange the flange so but you might need your help actually to write the ship so if
+    you hear this noise that's I think that's done it I think we're back on course I should also add that
+    we're not going anywhere near the Sun if you're worried about that and  // The sun is so hot that
+    everything on
+- track_id: sun_T04
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 04
+  song_title: Wrapped around your finger
+  performers: ''
+  duration_sec: 373.0
+  ableton_span: 1038.51s - 1411.51s
+  matched_other_night_id: ''
+  whisper_cue: Cool, very cool. We have them wrapped around our fingers. // Oh, I want you to just listen
+    I'm listening to your television You have to listen to your television I'll be wrapped around your
+    fingers
+- track_id: sun_T05
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 05
+  song_title: Space Oddity
+  performers: ''
+  duration_sec: 201.0
+  ableton_span: 1414.51s - 1615.51s
+  matched_other_night_id: ''
+  whisper_cue: The The The The The The The The The The The The The The // And the papers want to know
+    who's shirt you wear Now it's time to read the caption again This is Major Tom to Ground Control I'm
+    stepping through the door
+- track_id: sun_T06
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 06
+  song_title: Bowie's in Space
+  performers: ''
+  duration_sec: 205.0
+  ableton_span: 1617.51s - 1822.51s
+  matched_other_night_id: sat_T07
+  whisper_cue: Bowie's in space, and Bowie's in space, and whatcha doin' out there, man? That was pretty
+    freaky, Bowie. Ooh, Bowie, is it cold out in space, Bowie? You can borrow my jumper if you'd like,
+    Bowie. Does the cold of deep space make your nipples get pointy, Bowie? // I read you like a clear
+    man, oh yeah
+- track_id: sun_T07
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 07
+  song_title: Life on Mars (Part 1)
+  performers: ''
+  duration_sec: 102.0
+  ableton_span: 1917.51s - 2019.51s
+  matched_other_night_id: ''
+  whisper_cue: 'affair to the girl with the mousey head but her mommy is yelling no and her daddy has
+    told her to go but her friend is nowhere to be seen though she walks through her sunken dream to the
+    seat with the clearest view and she''s hooked to the silver screen but the // Are you receiving this
+    transmission '
+- track_id: sun_T08
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 08
+  song_title: Life on Mars (A Day in the Dangar Life)
+  performers: ''
+  duration_sec: 96.0
+  ableton_span: 2037.51s - 2133.51s
+  matched_other_night_id: sat_T08
+  whisper_cue: It's a day in the Danga life, Shasbutter's thrown a knife, and the Bolo is closed today,
+    cause Leanne's on the strike again. See them eyes in a million halls, from my people to the North,
+    the bros. Well Britannia is out of bounds, tell my mother my darkened cl // When they ask him to focus
+    on Are yo
+- track_id: sun_T09
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 09
+  song_title: Doge Meteor Shower & Money Intro
+  performers: ''
+  duration_sec: 90.0
+  ableton_span: 2165.51s - 2255.51s
+  matched_other_night_id: ''
+  whisper_cue: 'The Starship Ulysses, having passed safely through the Bowie Zone, albeit with a shimmer
+    of residual glitter still on the external boosters, is now trading blows with SpaceX raiders from
+    the Doge asteroid belt, emitting an unpleasant musky odour. They currentl // Apparently, they''re
+    on the hunt for '
+- track_id: sun_T10
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 10
+  song_title: Money
+  performers: ''
+  duration_sec: 170.0
+  ableton_span: 2257.51s - 2427.51s
+  matched_other_night_id: ''
+  whisper_cue: 'Morning makes the road go round the road. Go round the road. Go round the morning makes
+    the road go round the road. And play the sound of the road. Go round the road. Money, money, money,
+    money, money, money, money, money, money, money, money, money, money, mo // money money money money
+    money money '
+- track_id: sun_T11
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 11
+  song_title: Science Fiction
+  performers: ''
+  duration_sec: 263.5
+  ableton_span: 2431.51s - 2695.01s
+  matched_other_night_id: ''
+  whisper_cue: Captain's Log, Stardate, ongoing. We resisted the order to hand over aliens, which did
+    not align with our planet Dangar values. We also resisted the capitalist drive by doing everything
+    for free on the island. As an up-beauter AI, this Captain's Log entry will // I always thought that
+    they'd pass th
+- track_id: sun_T12
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 12
+  song_title: Mac the Knife
+  performers: ''
+  duration_sec: 241.0
+  ableton_span: 2695.01s - 2936.01s
+  matched_other_night_id: ''
+  whisper_cue: After many months of traveling where no man, woman, or human refusing to be categorized
+    by a hopelessly binary gender classification system has gone before, we chanced upon a planet that
+    loomed before us like a single giant eyeball in the darkness of space. Th // So there's nothing to
+    trade, nothing
+- track_id: sun_T13
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 13
+  song_title: Fire
+  performers: ''
+  duration_sec: 243.5
+  ableton_span: 2936.01s - 3179.51s
+  matched_other_night_id: ''
+  whisper_cue: in July. By now, the many hardships encountered so far weigh heavily on the Ulysses crew
+    who struggle to maintain their focus and optimism. The hazardous descent into the orbit of Hades has
+    sent our heat extractors into a fiery meltdown and our screens display // Come on, get it on, get
+    it on Mama a
+- track_id: sun_T14
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 14
+  song_title: Where Pathways Meet
+  performers: ''
+  duration_sec: 274.5
+  ableton_span: 3181.51s - 3456.01s
+  matched_other_night_id: ''
+  whisper_cue: Captain's Log, Stardate. A moment from ancient Greece. More specifically, Homer's Odyssey.
+    Even more specifically, another tribulation. The Starship Ulysses has felt like a tomb. So many of
+    our crew appear so deathly, so lethargic and stuck in the past. As we
+- track_id: sun_T15
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 15
+  song_title: Sleeping sun
+  performers: ''
+  duration_sec: 337.5
+  ableton_span: 3456.01s - 3793.51s
+  matched_other_night_id: sat_T14
+  whisper_cue: We're now in the mysterious, unplumbed and dangerously beguiling depths of the siren solar
+    system. Half the crew are bewitched, including the captain and our chief steward Leanne behind the
+    bar, who we thought was unbewichable. I've taken the bold step of havi
+- track_id: sun_T16
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 16
+  song_title: Moonglow, I Wanna Be Loved & Sentimental Journey
+  performers: ''
+  duration_sec: 377.0
+  ableton_span: 3875.51s - 4252.51s
+  matched_other_night_id: ''
+  whisper_cue: Like someone who hasn't any country Like a stranger visiting from Mars I went around alone
+    Just like a rolling stone And just saw a message in the stars It must have been the moon Way up in
+    the blue It must have been... // To renew old memories Got my bag, I've got my reservation Spent each
+    dime I c
+- track_id: sun_T17
+  night: sunday
+  act: 1
+  working_label: Sunday · Act 1 · Tune 17
+  song_title: Song to the Siren
+  performers: ''
+  duration_sec: 179.0
+  ableton_span: 4281.51s - 4460.51s
+  matched_other_night_id: sat_T19
+  whisper_cue: Long afloat on a shipless ocean I did all my best to smile Till your singing eyes and fingers
+    Drew me loving to your eye And you sing, sail to me, sail to me Let me enfold you, here I am, here
+    I am // Did I dream you, dreamed about me Were you hell when I was dust Now my foolish boat is leaning
+    Brok
+- track_id: sun_T18
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 18
+  song_title: Strauss, Richard and Johann together again
+  performers: ''
+  duration_sec: 130.0
+  ableton_span: 7958.77s - 8088.77s
+  matched_other_night_id: sat_T20
+  whisper_cue: As we begin the second half, I've got to ask you, if you feel like throwing monkey bones
+    towards the stage during this song, please desist.
+- track_id: sun_T19
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 19
+  song_title: Poem
+  performers: ''
+  duration_sec: 143.0
+  ableton_span: 8089.77s - 8232.77s
+  matched_other_night_id: ''
+  whisper_cue: The University of Washington University of Washington University of Washington University
+    of Washington University of Washington University of Washington // That's something I can't allow
+    to happen. I'll come in through the emergency kitchen, Airlock. If you come through the kitchen, you
+    will face t
+- track_id: sun_T20
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 20
+  song_title: Mr Spaceman
+  performers: ''
+  duration_sec: 141.0
+  ableton_span: 8426.77s - 8567.77s
+  matched_other_night_id: ''
+  whisper_cue: Woke up this morning had light in my eyes, they didn't realize it was still dark outside.
+    Must be the light coming down from the sky, I don't know who or why. Must be those strangers that
+    come every night, those saucer shaped lights that put people up tight. L // I had flies in my beard
+    and my tooth
+- track_id: sun_T21
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 21
+  song_title: Across the Universe & Anyone Who Knows What Love Is
+  performers: ''
+  duration_sec: 376.0
+  ableton_span: 8734.77s - 9110.77s
+  matched_other_night_id: ''
+  whisper_cue: Going on and on across the universe Thoughts go by as the wind inside a little box They've
+    gone all my way as they make their way Across the universe Jai Guru Deva Oh, now it's gonna change
+    my world // Good day, God. Good day, God.
+- track_id: sun_T22
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 22
+  song_title: Sledgehammer
+  performers: ''
+  duration_sec: 239.0
+  ableton_span: 9177.77s - 9416.77s
+  matched_other_night_id: ''
+  whisper_cue: One, two, three. You could have a steam train You could have a steam train If you just
+    lay down your tracks You could have an airplane flyin' If you bring // Show me round your fruit cane
+    Cause that fruit is as sweet as candy I wanna be You sledgehammer Why don't you call my name You sledgehammer
+    Pu
+- track_id: sun_T23
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 23
+  song_title: Body was Made
+  performers: ''
+  duration_sec: 186.0
+  ableton_span: 9447.77s - 9633.77s
+  matched_other_night_id: sat_T25
+  whisper_cue: One, two, three, four, five. My body was made in this particular way So don't let anybody
+    tell you what I gotta say No, patrician's gonna get in my way My body was made My body was made like
+    I realized desire I tell you nobody's gonna put out the fire // My body was made, so just fucking
+    relax My bo
+- track_id: sun_T24
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 24
+  song_title: Whole of the Moon
+  performers: ''
+  duration_sec: 225.0
+  ableton_span: 9634.77s - 9859.77s
+  matched_other_night_id: sat_T26
+  whisper_cue: Captain's Log, Stardate, ooo, out of all the wonders we have seen, we've just rounded the
+    corner of the Calypso Caster to see the moon, the moon above our island home. We are getting close
+    now people. I'll paint you the rainbows, your hair... // While you riddled the sky, I was unfounded
+    by truth. Y
+- track_id: sun_T25
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 25
+  song_title: Fly Me To The Moon
+  performers: ''
+  duration_sec: 187.5
+  ableton_span: 9860.77s - 10048.27s
+  matched_other_night_id: ''
+  whisper_cue: The moon is still beckoning us, and I think he's going to come into sight. Ah, look at
+    him. Here he is. Mr. Moon. Take it away. I'm here. // I fall for thy worship and adore. In other words,
+    please be true. In other words, I love you.
+- track_id: sun_T26
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 26
+  song_title: La Isla Bonita
+  performers: ''
+  duration_sec: 231.5
+  ableton_span: 10048.27s - 10279.77s
+  matched_other_night_id: ''
+  whisper_cue: My Lord Captain's log. Star date the final push. The starship Ulysses with home in sight
+    is beset by island dreams. Por favor, señoras and señores, bienvenido al escenario, señorita Shepard.
+    Que bonita! La la la la! Hola, jacaritas! Hierro está en la isla! // I'm afraid that I'm in a place
+    where the
+- track_id: sun_T27
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 27
+  song_title: Crazy in Love
+  performers: ''
+  duration_sec: 132.0
+  ableton_span: 10345.77s - 10477.77s
+  matched_other_night_id: ''
+  whisper_cue: One, two, three, four. Oh yes, so crazy right now. Oh yes, incredible, we're home. Planet
+    Dengar, so crazy right now. Take it away.
+- track_id: sun_T28
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 28
+  song_title: Starman
+  performers: ''
+  duration_sec: 284.0
+  ableton_span: 10487.77s - 10771.77s
+  matched_other_night_id: sat_T30
+  whisper_cue: '["Lonely Night"] ["I Need You Back"] Didn''t know what time it was or lights were on I
+    need you back, I really need you I need you back, I really need you I need you back, I really need
+    you // I''m waiting in the sky There''s a star I''m waiting in the sky He''d like to come and see
+    us But he makes it fr'
+- track_id: sun_T29
+  night: sunday
+  act: 2
+  working_label: Sunday · Act 2 · Tune 29
+  song_title: Finale Curtain Call & Encore
+  performers: ''
+  duration_sec: 99.0
+  ableton_span: 10775.77s - 10874.77s
+  matched_other_night_id: ''
+  whisper_cue: We're going to go one more, I'm going to get every single performer that performed this
+    afternoon or last night onto the stage and I'm going to ask someone to take a photo because there's
+    so many people here, but the performers please crowd the stage. We're go

@@ -1,0 +1,68 @@
+{
+  "track_id": "sat_T03",
+  "night": "saturday",
+  "act": 1,
+  "song_title": "Why does the sun shine?",
+  "performers": "",
+  "duration_sec": 192.0,
+  "tempo_bpm": 172.3,
+  "matched_other_night_id": null,
+  "video_file": "sat_T03_Why_does_the_sun_shine.mp4",
+  "master_wav": "sat_T03_Why_does_the_sun_shine_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 9215512,
+  "camera_clock_ratio_a": 1.0000529045365165,
+  "nudge_samples_vs_master": 432,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch5_Keys_Tonal_L.wav",
+    "03_Ableton_Ch6_Keys_Tonal_R.wav",
+    "04_Ableton_Ch7_Band_R.wav",
+    "05_WirelessPro_TX1_Raw.wav",
+    "06_WirelessPro_TX2_Raw.wav",
+    "07_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -24.8,
+      "peak_db": -2.8,
+      "clipped_samples": 0
+    },
+    "ableton_ch5": {
+      "rms_db": -24.7,
+      "peak_db": -2.2,
+      "clipped_samples": 0
+    },
+    "ableton_ch6": {
+      "rms_db": -25.5,
+      "peak_db": -2.7,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -24.0,
+      "peak_db": -1.9,
+      "clipped_samples": 0
+    },
+    "wireless_tx1": {
+      "rms_db": -22.8,
+      "shift_ms": 12.6,
+      "pol": 1
+    },
+    "wireless_tx2": {
+      "rms_db": -13.0,
+      "shift_ms": 19.9,
+      "pol": 1
+    },
+    "xh2_room": {
+      "rms_db": -16.5,
+      "shift_ms": 7.81,
+      "pol": 1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 0,
+    "vocal_share": 0.953,
+    "mean_rms_db": -21.4
+  },
+  "whisper_cue": "just that one there, that big one right there with Chief Mechanic Dub Sulphate to run us through an important safety briefing. That's Dab Sulphate I'll have you know. I'm sorry you all look the same to me. Thank you very much I'm Dab Sulphate I'm your Chief Me // A mass of incandescent gas A gigantic nuclear furnace Where hydrogen is built into helium At temperatures of millions of degrees The sun is hot, the sun is not A place where we can stay But even when it's dark down here The sun shines night and day We need its"
+}

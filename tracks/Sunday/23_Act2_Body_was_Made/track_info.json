@@ -1,0 +1,81 @@
+{
+  "track_id": "sun_T23",
+  "night": "sunday",
+  "act": 2,
+  "song_title": "Body was Made",
+  "performers": "",
+  "duration_sec": 186.0,
+  "tempo_bpm": 123.0,
+  "matched_other_night_id": "sat_T25",
+  "video_file": "sun_T23_Body_was_Made.mp4",
+  "master_wav": "sun_T23_Body_was_Made_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 8927547,
+  "camera_clock_ratio_a": 1.0000507729904855,
+  "nudge_samples_vs_master": 0,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch3_Lead_Vocal_Raw.wav",
+    "03_Ableton_Ch4_Sec_Vocal_Inst.wav",
+    "04_Ableton_Ch5_Keys_Tonal_L.wav",
+    "05_Ableton_Ch6_Keys_Tonal_R.wav",
+    "06_Ableton_Ch7_Band_R.wav",
+    "02b_Ableton_Ch3_Lead_Vocal_Declipped.wav",
+    "07_WirelessPro_TX1_Raw.wav",
+    "08_WirelessPro_TX2_Raw.wav",
+    "09_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -24.5,
+      "peak_db": -3.7,
+      "clipped_samples": 0
+    },
+    "ableton_ch3": {
+      "rms_db": -6.5,
+      "peak_db": 0.0,
+      "clipped_samples": 991814
+    },
+    "ableton_ch4": {
+      "rms_db": -24.6,
+      "peak_db": -5.1,
+      "clipped_samples": 0
+    },
+    "ableton_ch5": {
+      "rms_db": -33.7,
+      "peak_db": -15.8,
+      "clipped_samples": 0
+    },
+    "ableton_ch6": {
+      "rms_db": -34.2,
+      "peak_db": -16.3,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -20.4,
+      "peak_db": 0.0,
+      "clipped_samples": 3506
+    },
+    "wireless_tx1": {
+      "rms_db": -9.8,
+      "shift_ms": 3.9,
+      "pol": 1
+    },
+    "wireless_tx2": {
+      "rms_db": -7.8,
+      "shift_ms": 3.15,
+      "pol": 1
+    },
+    "xh2_room": {
+      "rms_db": -17.2,
+      "shift_ms": 2.15,
+      "pol": -1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 991814,
+    "vocal_share": 0.566,
+    "mean_rms_db": -20.6
+  },
+  "whisper_cue": "One, two, three, four, five. My body was made in this particular way So don't let anybody tell you what I gotta say No, patrician's gonna get in my way My body was made My body was made like I realized desire I tell you nobody's gonna put out the fire // My body was made, so just fucking relax My body is mine, it's up to me when I dance When I tell you that I wanna be free My body was made Let's go!"
+}

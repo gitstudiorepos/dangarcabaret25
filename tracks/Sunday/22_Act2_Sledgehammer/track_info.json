@@ -1,0 +1,81 @@
+{
+  "track_id": "sun_T22",
+  "night": "sunday",
+  "act": 2,
+  "song_title": "Sledgehammer",
+  "performers": "",
+  "duration_sec": 239.0,
+  "tempo_bpm": 112.3,
+  "matched_other_night_id": null,
+  "video_file": "sun_T22_Sledgehammer.mp4",
+  "master_wav": "sun_T22_Sledgehammer_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 11471418,
+  "camera_clock_ratio_a": 1.0000507729904855,
+  "nudge_samples_vs_master": 0,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch3_Lead_Vocal_Raw.wav",
+    "03_Ableton_Ch4_Sec_Vocal_Inst.wav",
+    "04_Ableton_Ch5_Keys_Tonal_L.wav",
+    "05_Ableton_Ch6_Keys_Tonal_R.wav",
+    "06_Ableton_Ch7_Band_R.wav",
+    "02b_Ableton_Ch3_Lead_Vocal_Declipped.wav",
+    "07_WirelessPro_TX1_Raw.wav",
+    "08_WirelessPro_TX2_Raw.wav",
+    "09_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -26.7,
+      "peak_db": -3.7,
+      "clipped_samples": 0
+    },
+    "ableton_ch3": {
+      "rms_db": -10.8,
+      "peak_db": 0.0,
+      "clipped_samples": 324180
+    },
+    "ableton_ch4": {
+      "rms_db": -22.3,
+      "peak_db": 0.0,
+      "clipped_samples": 2643
+    },
+    "ableton_ch5": {
+      "rms_db": -36.7,
+      "peak_db": -17.6,
+      "clipped_samples": 0
+    },
+    "ableton_ch6": {
+      "rms_db": -37.2,
+      "peak_db": -18.0,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -22.6,
+      "peak_db": 0.0,
+      "clipped_samples": 767
+    },
+    "wireless_tx1": {
+      "rms_db": -14.3,
+      "shift_ms": 1.27,
+      "pol": -1
+    },
+    "wireless_tx2": {
+      "rms_db": -12.6,
+      "shift_ms": 3.19,
+      "pol": 1
+    },
+    "xh2_room": {
+      "rms_db": -17.9,
+      "shift_ms": 1.1,
+      "pol": -1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 324180,
+    "vocal_share": 0.775,
+    "mean_rms_db": -23.9
+  },
+  "whisper_cue": "One, two, three. You could have a steam train You could have a steam train If you just lay down your tracks You could have an airplane flyin' If you bring // Show me round your fruit cane Cause that fruit is as sweet as candy I wanna be You sledgehammer Why don't you call my name You sledgehammer Put your mind at rest I wanna be"
+}

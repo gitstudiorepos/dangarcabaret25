@@ -1,0 +1,68 @@
+{
+  "track_id": "sat_T27",
+  "night": "saturday",
+  "act": 2,
+  "song_title": "Fly Me To The Moon",
+  "performers": "",
+  "duration_sec": 194.5,
+  "tempo_bpm": 129.2,
+  "matched_other_night_id": null,
+  "video_file": "sat_T27_Fly_Me_To_The_Moon.mp4",
+  "master_wav": "sat_T27_Fly_Me_To_The_Moon_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 9335512,
+  "camera_clock_ratio_a": 1.0000522344318366,
+  "nudge_samples_vs_master": 0,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch5_Keys_Tonal_L.wav",
+    "03_Ableton_Ch6_Keys_Tonal_R.wav",
+    "04_Ableton_Ch7_Band_R.wav",
+    "05_WirelessPro_TX1_Raw.wav",
+    "06_WirelessPro_TX2_Raw.wav",
+    "07_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -26.5,
+      "peak_db": -2.5,
+      "clipped_samples": 0
+    },
+    "ableton_ch5": {
+      "rms_db": -25.9,
+      "peak_db": -2.4,
+      "clipped_samples": 0
+    },
+    "ableton_ch6": {
+      "rms_db": -27.0,
+      "peak_db": -3.6,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -25.3,
+      "peak_db": -1.3,
+      "clipped_samples": 0
+    },
+    "wireless_tx1": {
+      "rms_db": -24.3,
+      "shift_ms": -4.98,
+      "pol": 1
+    },
+    "wireless_tx2": {
+      "rms_db": -12.1,
+      "shift_ms": 13.48,
+      "pol": 1
+    },
+    "xh2_room": {
+      "rms_db": -16.7,
+      "shift_ms": -4.12,
+      "pol": 1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 0,
+    "vocal_share": 0.883,
+    "mean_rms_db": -22.0
+  },
+  "whisper_cue": "One, two, three. [\"Astronaut Jack\"] Round of applause for Astronaut Jack. [\"Astronaut Jack\"] // Oh"
+}

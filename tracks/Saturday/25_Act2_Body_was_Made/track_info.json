@@ -1,0 +1,68 @@
+{
+  "track_id": "sat_T25",
+  "night": "saturday",
+  "act": 2,
+  "song_title": "Body was Made",
+  "performers": "",
+  "duration_sec": 181.0,
+  "tempo_bpm": 129.2,
+  "matched_other_night_id": "sun_T23",
+  "video_file": "sat_T25_Body_was_Made.mp4",
+  "master_wav": "sat_T25_Body_was_Made_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 8687546,
+  "camera_clock_ratio_a": 1.0000522344318366,
+  "nudge_samples_vs_master": 768,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch5_Keys_Tonal_L.wav",
+    "03_Ableton_Ch6_Keys_Tonal_R.wav",
+    "04_Ableton_Ch7_Band_R.wav",
+    "05_WirelessPro_TX1_Raw.wav",
+    "06_WirelessPro_TX2_Raw.wav",
+    "07_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -20.6,
+      "peak_db": 0.0,
+      "clipped_samples": 1194
+    },
+    "ableton_ch5": {
+      "rms_db": -24.8,
+      "peak_db": -4.3,
+      "clipped_samples": 0
+    },
+    "ableton_ch6": {
+      "rms_db": -25.7,
+      "peak_db": -5.2,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -20.2,
+      "peak_db": 0.0,
+      "clipped_samples": 1287
+    },
+    "wireless_tx1": {
+      "rms_db": -15.0,
+      "shift_ms": -2.21,
+      "pol": -1
+    },
+    "wireless_tx2": {
+      "rms_db": -7.2,
+      "shift_ms": 12.88,
+      "pol": -1
+    },
+    "xh2_room": {
+      "rms_db": -13.7,
+      "shift_ms": -1.69,
+      "pol": -1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 0,
+    "vocal_share": 0.304,
+    "mean_rms_db": -18.7
+  },
+  "whisper_cue": "Let's hear it for the first time. Let's hear it for the first time. Let's hear it for the first time. Let's hear it for the first time. My body was made in this particular way. There's nothing any old patrician wanna say. Your social police, hey, get out of my // Hey, my body's made, so just fucking relax. Don't tell me to go where I want to be back. I want to go forward, don't want to go back. Yeah, my body was made. Hey, hey, hey."
+}

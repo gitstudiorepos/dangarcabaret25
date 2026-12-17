@@ -1,0 +1,81 @@
+{
+  "track_id": "sun_T09",
+  "night": "sunday",
+  "act": 1,
+  "song_title": "Doge Meteor Shower & Money Intro",
+  "performers": "",
+  "duration_sec": 90.0,
+  "tempo_bpm": 112.3,
+  "matched_other_night_id": null,
+  "video_file": "sun_T09_Doge_Meteor_Shower_Money_Intro.mp4",
+  "master_wav": "sun_T09_Doge_Meteor_Shower_Money_Intro_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 4319793,
+  "camera_clock_ratio_a": 1.0000479141819938,
+  "nudge_samples_vs_master": 0,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch3_Lead_Vocal_Raw.wav",
+    "03_Ableton_Ch4_Sec_Vocal_Inst.wav",
+    "04_Ableton_Ch5_Keys_Tonal_L.wav",
+    "05_Ableton_Ch6_Keys_Tonal_R.wav",
+    "06_Ableton_Ch7_Band_R.wav",
+    "02b_Ableton_Ch3_Lead_Vocal_Declipped.wav",
+    "07_WirelessPro_TX1_Raw.wav",
+    "08_WirelessPro_TX2_Raw.wav",
+    "09_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -50.3,
+      "peak_db": -31.2,
+      "clipped_samples": 0
+    },
+    "ableton_ch3": {
+      "rms_db": -24.4,
+      "peak_db": -0.0,
+      "clipped_samples": 66
+    },
+    "ableton_ch4": {
+      "rms_db": -20.4,
+      "peak_db": 0.0,
+      "clipped_samples": 336
+    },
+    "ableton_ch5": {
+      "rms_db": -43.2,
+      "peak_db": -20.3,
+      "clipped_samples": 0
+    },
+    "ableton_ch6": {
+      "rms_db": -43.7,
+      "peak_db": -20.7,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -46.0,
+      "peak_db": -25.8,
+      "clipped_samples": 0
+    },
+    "wireless_tx1": {
+      "rms_db": -32.4,
+      "shift_ms": 7.9,
+      "pol": 1
+    },
+    "wireless_tx2": {
+      "rms_db": -23.1,
+      "shift_ms": -3.23,
+      "pol": -1
+    },
+    "xh2_room": {
+      "rms_db": -22.3,
+      "shift_ms": 0.23,
+      "pol": -1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 66,
+    "vocal_share": 0.851,
+    "mean_rms_db": -29.5
+  },
+  "whisper_cue": "The Starship Ulysses, having passed safely through the Bowie Zone, albeit with a shimmer of residual glitter still on the external boosters, is now trading blows with SpaceX raiders from the Doge asteroid belt, emitting an unpleasant musky odour. They currentl // Apparently, they're on the hunt for illegal aliens. Hmm, but isn't everyone an alien in space? So, what would I have to do? It's very simple. You grab the big, beautiful address that I give you and then you give the luxury views to the little orange man with a"
+}

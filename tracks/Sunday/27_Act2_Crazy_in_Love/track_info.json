@@ -1,0 +1,81 @@
+{
+  "track_id": "sun_T27",
+  "night": "sunday",
+  "act": 2,
+  "song_title": "Crazy in Love",
+  "performers": "",
+  "duration_sec": 132.0,
+  "tempo_bpm": 107.7,
+  "matched_other_night_id": null,
+  "video_file": "sun_T27_Crazy_in_Love.mp4",
+  "master_wav": "sun_T27_Crazy_in_Love_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 6335678,
+  "camera_clock_ratio_a": 1.0000507729904855,
+  "nudge_samples_vs_master": 0,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch3_Lead_Vocal_Raw.wav",
+    "03_Ableton_Ch4_Sec_Vocal_Inst.wav",
+    "04_Ableton_Ch5_Keys_Tonal_L.wav",
+    "05_Ableton_Ch6_Keys_Tonal_R.wav",
+    "06_Ableton_Ch7_Band_R.wav",
+    "02b_Ableton_Ch3_Lead_Vocal_Declipped.wav",
+    "07_WirelessPro_TX1_Raw.wav",
+    "08_WirelessPro_TX2_Raw.wav",
+    "09_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -29.3,
+      "peak_db": -6.6,
+      "clipped_samples": 0
+    },
+    "ableton_ch3": {
+      "rms_db": -8.9,
+      "peak_db": 0.0,
+      "clipped_samples": 195307
+    },
+    "ableton_ch4": {
+      "rms_db": -9.5,
+      "peak_db": 0.0,
+      "clipped_samples": 173460
+    },
+    "ableton_ch5": {
+      "rms_db": -24.7,
+      "peak_db": -0.1,
+      "clipped_samples": 1
+    },
+    "ableton_ch6": {
+      "rms_db": -25.1,
+      "peak_db": -0.4,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -25.1,
+      "peak_db": -3.0,
+      "clipped_samples": 0
+    },
+    "wireless_tx1": {
+      "rms_db": -11.0,
+      "shift_ms": 4.02,
+      "pol": -1
+    },
+    "wireless_tx2": {
+      "rms_db": -7.1,
+      "shift_ms": 2.83,
+      "pol": 1
+    },
+    "xh2_room": {
+      "rms_db": -17.3,
+      "shift_ms": -2.33,
+      "pol": 1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 195307,
+    "vocal_share": 0.547,
+    "mean_rms_db": -18.1
+  },
+  "whisper_cue": "One, two, three, four. Oh yes, so crazy right now. Oh yes, incredible, we're home. Planet Dengar, so crazy right now. Take it away."
+}

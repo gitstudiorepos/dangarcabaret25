@@ -1,0 +1,68 @@
+{
+  "track_id": "sat_T21",
+  "night": "saturday",
+  "act": 2,
+  "song_title": "Poem & Mr Spaceman",
+  "performers": "",
+  "duration_sec": 170.0,
+  "tempo_bpm": 117.5,
+  "matched_other_night_id": null,
+  "video_file": "sat_T21_Poem_Mr_Spaceman.mp4",
+  "master_wav": "sat_T21_Poem_Mr_Spaceman_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 8159574,
+  "camera_clock_ratio_a": 1.0000522344318366,
+  "nudge_samples_vs_master": -240,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch5_Keys_Tonal_L.wav",
+    "03_Ableton_Ch6_Keys_Tonal_R.wav",
+    "04_Ableton_Ch7_Band_R.wav",
+    "05_WirelessPro_TX1_Raw.wav",
+    "06_WirelessPro_TX2_Raw.wav",
+    "07_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -34.2,
+      "peak_db": -5.0,
+      "clipped_samples": 0
+    },
+    "ableton_ch5": {
+      "rms_db": -34.1,
+      "peak_db": -10.5,
+      "clipped_samples": 0
+    },
+    "ableton_ch6": {
+      "rms_db": -33.8,
+      "peak_db": -10.2,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -34.1,
+      "peak_db": -5.0,
+      "clipped_samples": 0
+    },
+    "wireless_tx1": {
+      "rms_db": -32.4,
+      "shift_ms": 4.0,
+      "pol": -1
+    },
+    "wireless_tx2": {
+      "rms_db": -20.5,
+      "shift_ms": 12.73,
+      "pol": -1
+    },
+    "xh2_room": {
+      "rms_db": -18.2,
+      "shift_ms": 4.4,
+      "pol": -1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 0,
+    "vocal_share": 0.489,
+    "mean_rms_db": -31.4
+  },
+  "whisper_cue": "I'm sorry, Captain, I'm afraid I can't do that. I think you know what the problem is, just as well as I do. I know you were planning to block me from stealing the show. // to run about consultancy's floor."
+}

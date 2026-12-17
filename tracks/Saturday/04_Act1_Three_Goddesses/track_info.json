@@ -1,0 +1,68 @@
+{
+  "track_id": "sat_T04",
+  "night": "saturday",
+  "act": 1,
+  "song_title": "Three Goddesses",
+  "performers": "",
+  "duration_sec": 106.5,
+  "tempo_bpm": 117.5,
+  "matched_other_night_id": null,
+  "video_file": "sat_T04_Three_Goddesses.mp4",
+  "master_wav": "sat_T04_Three_Goddesses_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 5111730,
+  "camera_clock_ratio_a": 1.0000529045365165,
+  "nudge_samples_vs_master": 0,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch5_Keys_Tonal_L.wav",
+    "03_Ableton_Ch6_Keys_Tonal_R.wav",
+    "04_Ableton_Ch7_Band_R.wav",
+    "05_WirelessPro_TX1_Raw.wav",
+    "06_WirelessPro_TX2_Raw.wav",
+    "07_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -35.3,
+      "peak_db": -12.6,
+      "clipped_samples": 0
+    },
+    "ableton_ch5": {
+      "rms_db": -34.3,
+      "peak_db": -12.5,
+      "clipped_samples": 0
+    },
+    "ableton_ch6": {
+      "rms_db": -34.7,
+      "peak_db": -14.2,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -36.0,
+      "peak_db": -13.0,
+      "clipped_samples": 0
+    },
+    "wireless_tx1": {
+      "rms_db": -29.9,
+      "shift_ms": -22.98,
+      "pol": -1
+    },
+    "wireless_tx2": {
+      "rms_db": -20.7,
+      "shift_ms": 18.9,
+      "pol": 1
+    },
+    "xh2_room": {
+      "rms_db": -17.9,
+      "shift_ms": -38.17,
+      "pol": 1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 0,
+    "vocal_share": 0.343,
+    "mean_rms_db": -32.1
+  },
+  "whisper_cue": "and add on another five years, a breakdown on the freeway, and a ferry fare increase. Oh yes, it'll be years and years and years from now. Cool, very cool. We have them wrapped around our fingers."
+}

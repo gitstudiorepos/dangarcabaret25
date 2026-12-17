@@ -1,0 +1,81 @@
+{
+  "track_id": "sun_T15",
+  "night": "sunday",
+  "act": 1,
+  "song_title": "Sleeping sun",
+  "performers": "",
+  "duration_sec": 337.5,
+  "tempo_bpm": 117.5,
+  "matched_other_night_id": "sat_T14",
+  "video_file": "sun_T15_Sleeping_sun.mp4",
+  "master_wav": "sun_T15_Sleeping_sun_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 16199224,
+  "camera_clock_ratio_a": 1.0000479141819938,
+  "nudge_samples_vs_master": 0,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch3_Lead_Vocal_Raw.wav",
+    "03_Ableton_Ch4_Sec_Vocal_Inst.wav",
+    "04_Ableton_Ch5_Keys_Tonal_L.wav",
+    "05_Ableton_Ch6_Keys_Tonal_R.wav",
+    "06_Ableton_Ch7_Band_R.wav",
+    "02b_Ableton_Ch3_Lead_Vocal_Declipped.wav",
+    "07_WirelessPro_TX1_Raw.wav",
+    "08_WirelessPro_TX2_Raw.wav",
+    "09_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -31.3,
+      "peak_db": -4.6,
+      "clipped_samples": 0
+    },
+    "ableton_ch3": {
+      "rms_db": -12.7,
+      "peak_db": 0.0,
+      "clipped_samples": 108843
+    },
+    "ableton_ch4": {
+      "rms_db": -23.2,
+      "peak_db": 0.0,
+      "clipped_samples": 7602
+    },
+    "ableton_ch5": {
+      "rms_db": -31.8,
+      "peak_db": -9.5,
+      "clipped_samples": 0
+    },
+    "ableton_ch6": {
+      "rms_db": -32.3,
+      "peak_db": -10.3,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -27.6,
+      "peak_db": -0.5,
+      "clipped_samples": 0
+    },
+    "wireless_tx1": {
+      "rms_db": -21.4,
+      "shift_ms": -7.54,
+      "pol": 1
+    },
+    "wireless_tx2": {
+      "rms_db": -16.0,
+      "shift_ms": 1.81,
+      "pol": -1
+    },
+    "xh2_room": {
+      "rms_db": -18.9,
+      "shift_ms": 1.62,
+      "pol": 1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 108843,
+    "vocal_share": 0.416,
+    "mean_rms_db": -20.7
+  },
+  "whisper_cue": "We're now in the mysterious, unplumbed and dangerously beguiling depths of the siren solar system. Half the crew are bewitched, including the captain and our chief steward Leanne behind the bar, who we thought was unbewichable. I've taken the bold step of havi"
+}

@@ -1,0 +1,81 @@
+{
+  "track_id": "sun_T21",
+  "night": "sunday",
+  "act": 2,
+  "song_title": "Across the Universe & Anyone Who Knows What Love Is",
+  "performers": "",
+  "duration_sec": 376.0,
+  "tempo_bpm": 117.5,
+  "matched_other_night_id": null,
+  "video_file": "sun_T21_Across_the_Universe_Anyone_Who_Knows_What_Love_I.mp4",
+  "master_wav": "sun_T21_Across_the_Universe_Anyone_Who_Knows_What_Love_I_master.wav",
+  "sample_rate": 48000,
+  "master_samples": 18047084,
+  "camera_clock_ratio_a": 1.0000507729904855,
+  "nudge_samples_vs_master": 0,
+  "stems": [
+    "01_Ableton_Ch2_Band_L.wav",
+    "02_Ableton_Ch3_Lead_Vocal_Raw.wav",
+    "03_Ableton_Ch4_Sec_Vocal_Inst.wav",
+    "04_Ableton_Ch5_Keys_Tonal_L.wav",
+    "05_Ableton_Ch6_Keys_Tonal_R.wav",
+    "06_Ableton_Ch7_Band_R.wav",
+    "02b_Ableton_Ch3_Lead_Vocal_Declipped.wav",
+    "07_WirelessPro_TX1_Raw.wav",
+    "08_WirelessPro_TX2_Raw.wav",
+    "09_XH2_Camera_Room_Stereo.wav"
+  ],
+  "channel_stats": {
+    "ableton_ch2": {
+      "rms_db": -39.1,
+      "peak_db": -12.9,
+      "clipped_samples": 0
+    },
+    "ableton_ch3": {
+      "rms_db": -18.0,
+      "peak_db": 0.0,
+      "clipped_samples": 2321
+    },
+    "ableton_ch4": {
+      "rms_db": -45.4,
+      "peak_db": -25.0,
+      "clipped_samples": 0
+    },
+    "ableton_ch5": {
+      "rms_db": -35.1,
+      "peak_db": -17.6,
+      "clipped_samples": 0
+    },
+    "ableton_ch6": {
+      "rms_db": -35.6,
+      "peak_db": -18.2,
+      "clipped_samples": 0
+    },
+    "ableton_ch7": {
+      "rms_db": -35.1,
+      "peak_db": -9.6,
+      "clipped_samples": 0
+    },
+    "wireless_tx1": {
+      "rms_db": -21.5,
+      "shift_ms": 2.79,
+      "pol": -1
+    },
+    "wireless_tx2": {
+      "rms_db": -18.2,
+      "shift_ms": 35.15,
+      "pol": -1
+    },
+    "xh2_room": {
+      "rms_db": -18.5,
+      "shift_ms": 3.73,
+      "pol": 1
+    }
+  },
+  "mix_recipe_summary": {
+    "declipped_samples": 2321,
+    "vocal_share": 0.252,
+    "mean_rms_db": -28.6
+  },
+  "whisper_cue": "Going on and on across the universe Thoughts go by as the wind inside a little box They've gone all my way as they make their way Across the universe Jai Guru Deva Oh, now it's gonna change my world // Good day, God. Good day, God."
+}
