@@ -77,3 +77,10 @@ git add .gitattributes .gitignore
 git add .
 git commit -m "Cabaret '25 — A DANGAR SPACE ODDYSSEY masters, playlists & synced multitrack stems"
 ```
+
+---
+
+## Companion GitStudio Sync Tools
+
+- **[LARGE_FILES_GUIDE.md](LARGE_FILES_GUIDE.md)** — Resumable Two-Window Sync (`./sync-large-files.sh` + `./check-sync-progress.sh`) & automatic `.git/lfs/objects/` pruning.
+- **[gitstudio-helper.sh](gitstudio-helper.sh)** — Interactive menu for pulling updates, pushing edits, and opening this vault.
